@@ -1,7 +1,7 @@
 # Changelog
 
-## [v2.1.2](https://github.com/hibbitts-design/docsify-open-multicourse-starter-kit/releases/tag/v2.1.2)
-### XX/XX/2026
+## [v2.2.0](https://github.com/hibbitts-design/docsify-open-multicourse-starter-kit/releases/tag/v2.2.0)
+### 11/29/2026
 
 **New:**
 * Card list in rows: `card-list-rows` shows one card per row, for cards without images, such as a guide's sections
@@ -11,12 +11,16 @@
 
 **Improved:**
 * A long site title wraps onto a second line on phones instead of running off the page
+* Search stays within the current course or guide on sites with a folder per course or guide
 * A guide cover has a faint edge and soft shadow, as in Open Publishing Space, so a light cover stands out from the page
 * A card whose title is a link can be clicked anywhere – on its image, title or text – yet is still one link for keyboard and screen reader users, so its image no longer needs to be a second link
 * Each page has its own Browser tab title, such as "Week 1 | CPT-363" or "Module 2 | CPT363-1"
 * The ← → keys go to the previous and next page
 * Badges have WCAG AA contrast: the default background is a little darker
 * Previous/Next no longer briefly shows the new page partway down before it scrolls to the top
+
+**Bugfix:**
+* Cards in a list are the same height in each row, even when one has fewer parts (such as no subtitle)
 
 ## [v2.1.1](https://github.com/hibbitts-design/docsify-open-multicourse-starter-kit/releases/tag/v2.1.1)
 ### 11/17/2026
